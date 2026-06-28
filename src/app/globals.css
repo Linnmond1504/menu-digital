@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  /* === Paleta principal === */
+  --color-cream: #faf7f2;       /* Fondo base, blanco cálido */
+  --color-forest: #1b4332;      /* Verde bosque - texto y acentos fuertes */
+  --color-mint: #52b788;        /* Verde menta - CTAs, tags activos */
+  --color-mint-light: #95d5b2;  /* Verde menta claro - hovers, fondos suaves */
+  --color-coffee: #6b4423;      /* Marrón café - acentos cálidos */
+  --color-coffee-dark: #3d2817; /* Marrón oscuro - footer, contraste */
+  --color-ink: #2d2424;         /* Texto principal, casi negro cálido */
+  --color-white: #ffffff;
+}
+
+@theme inline {
+  --color-cream: var(--color-cream);
+  --color-forest: var(--color-forest);
+  --color-mint: var(--color-mint);
+  --color-mint-light: var(--color-mint-light);
+  --color-coffee: var(--color-coffee);
+  --color-coffee-dark: var(--color-coffee-dark);
+  --color-ink: var(--color-ink);
+
+  --font-sans: var(--font-poppins);
+
+  --animate-fade-up: fade-up 0.6s ease-out forwards;
+  --animate-scale-in: scale-in 0.4s ease-out forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scale-in {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-poppins), sans-serif;
+}
+
+/* === Utilidades de glassmorphism === */
+.glass {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(27, 67, 50, 0.55);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Scrollbar discreto para la fila de filtros horizontal */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respeta preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
