@@ -36,8 +36,8 @@ Con ese email y contraseña vas a entrar a `/admin/login`.
 3. En este proyecto, renombrar `.env.local.example` a `.env.local` y completar:
 
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://tu-proyecto.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=tu-anon-key-aqui
+NEXT_PUBLIC_SUPABASE_URL=https://coullezzmxdxxgozyrvg.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNvdWxsZXp6bXhkeHhnb3p5cnZnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ1ODQxMjgsImV4cCI6MjEwMDE2MDEyOH0.lke-hn-ygBsB_tsx7WSfAFf37b2CObKTCt__v4xi4TY
 ```
 
 ## 5. Correr el proyecto localmente
